@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psicóloga Yasmin Marques Rocha | TEA, TDAH e AH/SD em Goiânia</title>
+<meta name="description" content="Psicóloga Yasmin Marques Rocha (CRP 09/14744) em Goiânia. Atendimento em TEA, TDAH e Altas Habilidades/Superdotação. Especialista em Gestalt-terapia. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== Paleta — troque aqui para ajustar às cores do Instagram ===== */
+  :root{
+    --primaria:#8a6f9e;      /* lilás suave */
+    --primaria-escura:#5e4a70;
+    --secundaria:#c9a27e;    /* nude / caramelo */
+    --fundo:#faf6f2;         /* creme */
+    --fundo-alt:#f1e9e3;
+    --texto:#3d3440;
+    --texto-suave:#6f6573;
+    --branco:#ffffff;
+    --whats:#25d366;
+    --raio:18px;
+    --sombra:0 10px 30px rgba(61,52,64,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Nunito Sans',sans-serif;color:var(--texto);background:var(--fundo);line-height:1.7;font-size:17px}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.2;color:var(--primaria-escura)}
+  a{color:inherit;text-decoration:none}
+  .container{width:min(1140px,92%);margin:0 auto}
+  section{padding:90px 0}
+  .rotulo{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--secundaria);font-weight:700;margin-bottom:14px}
+  .titulo-secao{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:18px}
+  .sub-secao{color:var(--texto-suave);max-width:640px}
+  .centro{text-align:center}.centro .sub-secao{margin:0 auto}
+
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--primaria);color:var(--branco);padding:15px 30px;border-radius:50px;font-weight:700;font-size:.92rem;letter-spacing:.06em;text-transform:uppercase;transition:.25s;box-shadow:0 8px 20px rgba(138,111,158,.3)}
+  .btn:hover{background:var(--primaria-escura);transform:translateY(-2px)}
+  .btn-contorno{background:transparent;color:var(--primaria-escura);border:2px solid var(--primaria);box-shadow:none}
+  .btn-contorno:hover{background:var(--primaria);color:var(--branco)}
+  .btn svg{width:20px;height:20px;fill:currentColor}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(250,246,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(138,111,158,.12)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--primaria-escura);line-height:1.1}
+  .logo small{display:block;font-family:'Nunito Sans';font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--secundaria)}
+  .menu{display:flex;gap:30px;list-style:none;align-items:center}
+  .menu a{font-size:.95rem;font-weight:600;color:var(--texto-suave);transition:.2s}
+  .menu a:hover{color:var(--primaria)}
+  .icones{display:flex;gap:12px}
+  .icones a{width:38px;height:38px;border-radius:50%;background:var(--fundo-alt);display:grid;place-items:center;transition:.2s}
+  .icones a:hover{background:var(--primaria)}
+  .icones a:hover svg{fill:#fff}
+  .icones svg{width:18px;height:18px;fill:var(--primaria-escura)}
+  .hamburguer{display:none;background:none;border:none;cursor:pointer}
+  .hamburguer span{display:block;width:26px;height:2px;background:var(--primaria-escura);margin:6px 0;transition:.3s}
+
+  /* Hero */
+  .hero{padding:80px 0 100px;background:radial-gradient(circle at 85% 20%,rgba(201,162,126,.18),transparent 45%),radial-gradient(circle at 10% 90%,rgba(138,111,158,.14),transparent 45%)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+  .hero h1{font-size:clamp(2.4rem,5vw,3.7rem);margin-bottom:22px}
+  .hero h1 em{color:var(--secundaria);font-style:italic}
+  .hero p{color:var(--texto-suave);font-size:1.1rem;margin-bottom:30px;max-width:540px}
+  .hero-acoes{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:30px}
+  .hero-info{display:flex;gap:26px;flex-wrap:wrap;font-size:.9rem;color:var(--texto-suave)}
+  .hero-info strong{color:var(--primaria-escura)}
+  .foto-wrap{position:relative}
+  .foto{aspect-ratio:4/5;border-radius:200px 200px var(--raio) var(--raio);background:linear-gradient(160deg,var(--fundo-alt),#e4d6e6);display:grid;place-items:center;overflow:hidden;box-shadow:var(--sombra)}
+  .foto img{width:100%;height:100%;object-fit:cover}
+  .foto .monograma{font-family:'Cormorant Garamond',serif;font-size:7rem;color:var(--primaria);opacity:.55}
+  .selo{position:absolute;bottom:28px;left:-28px;background:var(--branco);padding:16px 22px;border-radius:14px;box-shadow:var(--sombra);font-size:.85rem}
+  .selo strong{display:block;color:var(--primaria-escura);font-size:1rem}
+
+  /* Especialidades */
+  .especialidades{background:var(--branco)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:50px}
+  .card{background:var(--fundo);padding:36px 30px;border-radius:var(--raio);transition:.3s;display:flex;flex-direction:column;border:1px solid transparent}
+  .card:hover{transform:translateY(-6px);box-shadow:var(--sombra);border-color:rgba(138,111,158,.2)}
+  .card .icone{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,var(--primaria),var(--secundaria));display:grid;place-items:center;margin-bottom:22px}
+  .card .icone svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.8}
+  .card h3{font-size:1.55rem;margin-bottom:10px}
+  .card p{color:var(--texto-suave);font-size:.97rem;flex:1;margin-bottom:20px}
+  .card a{font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--primaria)}
+  .card a:hover{color:var(--secundaria)}
+
+  /* Pilares */
+  .pilares-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:50px 0 46px}
+  .pilar{text-align:center;padding:10px 20px}
+  .pilar .num{font-family:'Cormorant Garamond',serif;font-size:3.2rem;color:var(--secundaria);line-height:1}
+  .pilar h3{font-size:1.6rem;margin:10px 0}
+  .pilar p{color:var(--texto-suave);font-size:.97rem}
+
+  /* Sobre */
+  .sobre{background:var(--fundo-alt)}
+  .sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+  .sobre .foto{border-radius:var(--raio) var(--raio) 200px 200px}
+  .sobre p{color:var(--texto-suave);margin-bottom:18px}
+  .tags{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 32px}
+  .tags span{background:var(--branco);color:var(--primaria-escura);padding:8px 16px;border-radius:30px;font-size:.85rem;font-weight:600}
+
+  /* Como funciona */
+  .passos{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:50px;counter-reset:passo}
+  .passo{background:var(--branco);padding:32px 26px;border-radius:var(--raio);box-shadow:var(--sombra);position:relative}
+  .passo::before{counter-increment:passo;content:"0" counter(passo);font-family:'Cormorant Garamond',serif;font-size:2.4rem;color:var(--primaria);opacity:.35;display:block;margin-bottom:6px}
+  .passo h3{font-size:1.35rem;margin-bottom:8px}
+  .passo p{font-size:.93rem;color:var(--texto-suave)}
+
+  /* Contato */
+  .contato{background:var(--branco)}
+  .contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:50px}
+  .info-bloco{margin-bottom:28px}
+  .info-bloco h3{font-size:1.4rem;margin-bottom:8px}
+  .info-bloco p,.info-bloco a{color:var(--texto-suave)}
+  .info-bloco a:hover{color:var(--primaria)}
+  .horarios{list-style:none}
+  .horarios li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed rgba(138,111,158,.25);color:var(--texto-suave);font-size:.96rem}
+  .horarios li span:last-child{font-weight:700;color:var(--texto)}
+  .horarios li.fechado span:last-child{color:#b07a7a;font-weight:600}
+  .mapa{border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);min-height:420px}
+  .mapa iframe{width:100%;height:100%;min-height:420px;border:0}
+
+  /* CTA final */
+  .cta-final{background:linear-gradient(135deg,var(--primaria-escura),var(--primaria));color:var(--branco);text-align:center}
+  .cta-final h2{color:var(--branco);font-size:clamp(2rem,4vw,3rem);margin-bottom:16px}
+  .cta-final p{opacity:.9;max-width:600px;margin:0 auto 34px}
+  .cta-final .btn{background:var(--branco);color:var(--primaria-escura)}
+  .cta-final .btn:hover{background:var(--secundaria);color:var(--branco)}
+
+  footer{background:#2f2833;color:rgba(255,255,255,.7);padding:40px 0;font-size:.88rem}
+  .rodape{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+  footer a:hover{color:#fff}
+
+  .whats-flutuante{position:fixed;right:22px;bottom:22px;width:62px;height:62px;border-radius:50%;background:var(--whats);display:grid;place-items:center;box-shadow:0 8px 24px rgba(37,211,102,.45);z-index:60;transition:.25s}
+  .whats-flutuante:hover{transform:scale(1.08)}
+  .whats-flutuante svg{width:32px;height:32px;fill:#fff}
+
+  .revelar{opacity:0;transform:translateY(30px);transition:.8s ease}
+  .revelar.visivel{opacity:1;transform:none}
+
+  @media(max-width:960px){
+    .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+    .foto-wrap{max-width:380px;margin:0 auto}
+    .selo{left:0}
+    .pilares-grid{grid-template-columns:1fr}
+    .passos{grid-template-columns:1fr 1fr}
+    .menu{position:fixed;top:78px;left:0;right:0;flex-direction:column;background:var(--fundo);padding:30px;gap:22px;transform:translateY(-130%);transition:.35s;box-shadow:var(--sombra)}
+    .menu.aberto{transform:none}
+    .hamburguer{display:block}
+    .icones{display:none}
+  }
+  @media(max-width:560px){
+    section{padding:70px 0}
+    .passos{grid-template-columns:1fr}
+    .hero-acoes .btn{width:100%;justify-content:center}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="logo">Yasmin Marques Rocha<small>Psicóloga · CRP 09/14744</small></a>
+    <ul class="menu" id="menu">
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#especialidades">Especialidades</a></li>
+      <li><a href="#sobre">Sobre mim</a></li>
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <div class="icones">
+      <a href="https://www.instagram.com/psicologayasminmarques/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 100 10.2 5.1 5.1 0 000-10.2zm0 8.4a3.3 3.3 0 110-6.6 3.3 3.3 0 010 6.6zm5.3-9.8a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg></a>
+      <a href="https://wa.me/5562999231445?text=Ol%C3%A1%2C%20Yasmin!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1112 21.8zm8.4-18.2A11.8 11.8 0 002 17.8L.3 24l6.3-1.7A11.8 11.8 0 0024 12c0-3.2-1.2-6.1-3.6-8.4z"/></svg></a>
+    </div>
+    <button class="hamburguer" id="hamburguer" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div class="revelar">
+      <span class="rotulo">Psicologia clínica · Goiânia - GO</span>
+      <h1>Um espaço de acolhimento para <em>mentes neurodivergentes</em> e suas famílias</h1>
+      <p>Atendimento psicológico com foco em TEA, TDAH e Altas Habilidades/Superdotação, com uma escuta atenta à forma única como cada pessoa sente, pensa e se relaciona com o mundo.</p>
+      <div class="hero-acoes">
+        <a class="btn" href="https://wa.me/5562999231445?text=Ol%C3%A1%2C%20Yasmin!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1112 21.8zm8.4-18.2A11.8 11.8 0 002 17.8L.3 24l6.3-1.7A11.8 11.8 0 0024 12c0-3.2-1.2-6.1-3.6-8.4z"/></svg>
+          Agendar consulta
+        </a>
+        <a class="btn btn-contorno" href="#especialidades">Conheça os atendimentos</a>
+      </div>
+      <div class="hero-info">
+        <span><strong>CRP 09/14744</strong></span>
+        <span><strong>Esp.</strong> Gestalt-terapia</span>
+        <span><strong>Presencial</strong> · St. Central</span>
+      </div>
+    </div>
+    <div class="foto-wrap revelar">
+      <div class="foto">
+        <!-- Troque pela foto da Yasmin: <img src="foto-yasmin.jpg" alt="Psicóloga Yasmin Marques Rocha"> -->
+        <span class="monograma">YM</span>
+      </div>
+      <div class="selo"><strong>Psicóloga Yasmin Marques</strong>TEA · TDAH · AH/SD</div>
+    </div>
+  </div>
+</section>
+
+<!-- ESPECIALIDADES -->
+<section class="especialidades" id="especialidades">
+  <div class="container">
+    <div class="centro revelar">
+      <span class="rotulo">Especialidades</span>
+      <h2 class="titulo-secao">Como posso te ajudar</h2>
+      <p class="sub-secao">Cada pessoa tem seu próprio ritmo e sua própria história. O atendimento é construído a partir de quem você é, e não de rótulos.</p>
+    </div>
+    <div class="cards">
+      <div class="card revelar">
+        <div class="icone"><svg viewBox="0 0 24 24"><path d="M12 3c-3 0-5 2-5 4.5 0 1.5.8 2.6 1.8 3.3-.6.6-1.3 1.6-1.3 3.2 0 2.5 2 4.5 4.5 4.5s4.5-2 4.5-4.5c0-1.6-.7-2.6-1.3-3.2 1-.7 1.8-1.8 1.8-3.3C17 5 15 3 12 3z"/><path d="M12 18.5V21"/></svg></div>
+        <h3>TEA</h3>
+        <p>Acompanhamento de crianças, adolescentes e adultos no Transtorno do Espectro Autista, respeitando a singularidade, as necessidades sensoriais e a comunicação de cada um.</p>
+        <a href="https://wa.me/5562999231445?text=Ol%C3%A1%2C%20Yasmin!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20em%20TEA." target="_blank" rel="noopener">Agendar consulta →</a>
+      </div>
+      <div class="card revelar">
+        <div class="icone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>TDAH</h3>
+        <p>Suporte para lidar com desatenção, impulsividade e organização no dia a dia, fortalecendo a autoestima e criando estratégias que funcionem para a sua realidade.</p>
+        <a href="https://wa.me/5562999231445?text=Ol%C3%A1%2C%20Yasmin!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20em%20TDAH." target="_blank" rel="noopener">Agendar consulta →</a>
+      </div>
+      <div class="card revelar">
+        <div class="icone"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg></div>
+        <h3>AH/SD</h3>
+        <p>Acolhimento para pessoas com Altas Habilidades/Superdotação, olhando além do desempenho: emoções intensas, sensação de não pertencimento e relações.</p>
+        <a href="https://wa.me/5562999231445?text=Ol%C3%A1%2C%20Yasmin!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20em%20Altas%20Habilidades." target="_blank" rel="noopener">Agendar consulta →</a>
+      </div>
+      <div class="card revelar">
+        <div class="icone"><svg viewBox="0 0 24 24"><circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/></svg></div>
+        <h3>Gestalt-terapia</h3>
+        <p>Psicoterapia focada no aqui e agora, na consciência de si e na relação terapêutica, ajudando você a perceber suas necessidades e fazer escolhas com mais autonomia.</p>
+        <a href="https://wa.me/5562999231445?text=Ol%C3%A1%2C%20Yasmin!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o%20de%20psicoterapia." target="_blank" rel="noopener">Agendar consulta →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PILARES -->
+<section class="pilares">
+  <div class="container centro">
+    <div class="revelar">
+      <span class="rotulo">Meu jeito de atender</span>
+      <h2 class="titulo-secao">Os pilares do cuidado</h2>
+    </div>
+    <div class="pilares-grid">
+      <div class="pilar revelar"><div class="num">01</div><h3>Acolhimento sem julgamentos</h3><p>Um espaço seguro para ser quem você é, com suas particularidades, tempos e formas de expressão.</p></div>
+      <div class="pilar revelar"><div class="num">02</div><h3>Olhar individualizado</h3><p>Nenhum diagnóstico define uma pessoa. O processo é pensado para a sua história e o seu contexto.</p></div>
+      <div class="pilar revelar"><div class="num">03</div><h3>Parceria com a família</h3><p>Quando faz sentido, a família e a rede de apoio participam, ampliando o cuidado para além do consultório.</p></div>
+    </div>
+    <a class="btn revelar" href="https://wa.me/5562999231445?text=Ol%C3%A1%2C%20Yasmin!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar consulta</a>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="container sobre-grid">
+    <div class="foto-wrap revelar">
+      <div class="foto">
+        <!-- Troque por uma segunda foto: <img src="foto-yasmin-2.jpg" alt="Yasmin Marques Rocha"> -->
+        <span class="monograma">YM</span>
+      </div>
+    </div>
+    <div class="revelar">
+      <span class="rotulo">Sobre mim</span>
+      <h2 class="titulo-secao">Olá, eu sou a Yasmin</h2>
+      <p>Sou psicóloga clínica (CRP 09/14744), especialista em Gestalt-terapia e atualmente em formação em Neuropsicologia. Meu trabalho é dedicado ao cuidado de pessoas neurodivergentes, com atenção especial a TEA, TDAH e Altas Habilidades/Superdotação.</p>
+      <p>Acredito que compreender o próprio funcionamento é um passo importante para viver com mais leveza. No consultório, busco construir uma relação de confiança, em que cada pessoa se sinta vista, respeitada e acompanhada no seu ritmo.</p>
+      <div class="tags">
+        <span>CRP 09/14744</span>
+        <span>Esp. Gestalt-terapia</span>
+        <span>Neuropsicologia (em formação)</span>
+        <span>TEA · TDAH · AH/SD</span>
+      </div>
+      <a class="btn" href="https://wa.me/5562999231445?text=Ol%C3%A1%2C%20Yasmin!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar consulta</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="container">
+    <div class="centro revelar">
+      <span class="rotulo">Primeiros passos</span>
+      <h2 class="titulo-secao">Como funciona o atendimento</h2>
+      <p class="sub-secao">Um caminho simples para você começar com tranquilidade.</p>
+    </div>
+    <div class="passos">
+      <div class="passo revelar"><h3>Contato</h3><p>Você me chama no WhatsApp e conta um pouco sobre o que está buscando.</p></div>
+      <div class="passo revelar"><h3>Agendamento</h3><p>Escolhemos juntos o melhor dia e horário dentro da agenda disponível.</p></div>
+      <div class="passo revelar"><h3>Primeira sessão</h3><p>Um encontro para nos conhecermos, entender sua demanda e tirar dúvidas.</p></div>
+      <div class="passo revelar"><h3>Acompanhamento</h3><p>Seguimos com um plano de cuidado pensado para você e revisado ao longo do processo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="container">
+    <div class="centro revelar">
+      <span class="rotulo">Contato</span>
+      <h2 class="titulo-secao">Onde me encontrar</h2>
+    </div>
+    <div class="contato-grid">
+      <div class="revelar">
+        <div class="info-bloco">
+          <h3>Endereço</h3>
+          <p>Edifício MinasBank<br>Av. Goiás, 606 - St. Central<br>Goiânia - GO, 74063-010</p>
+        </div>
+        <div class="info-bloco">
+          <h3>WhatsApp</h3>
+          <a href="https://wa.me/5562999231445" target="_blank" rel="noopener">(62) 99923-1445</a>
+        </div>
+        <div class="info-bloco">
+          <h3>Instagram</h3>
+          <a href="https://www.instagram.com/psicologayasminmarques/" target="_blank" rel="noopener">@psicologayasminmarques</a>
+        </div>
+        <div class="info-bloco">
+          <h3>Horário de atendimento</h3>
+          <ul class="horarios">
+            <li><span>Segunda-feira</span><span>10:00 – 20:00</span></li>
+            <li><span>Terça-feira</span><span>09:00 – 20:00</span></li>
+            <li><span>Quarta-feira</span><span>10:00 – 20:00</span></li>
+            <li><span>Quinta-feira</span><span>08:00 – 20:00</span></li>
+            <li><span>Sexta-feira</span><span>10:00 – 18:00</span></li>
+            <li class="fechado"><span>Sábado</span><span>Fechado</span></li>
+            <li class="fechado"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mapa revelar">
+        <iframe src="https://www.google.com/maps?q=Edif%C3%ADcio%20MinasBank%2C%20Av.%20Goi%C3%A1s%2C%20606%20-%20St.%20Central%2C%20Goi%C3%A2nia%20-%20GO%2C%2074063-010&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa do consultório"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="container revelar">
+    <h2>Dê o primeiro passo no seu cuidado</h2>
+    <p>Buscar ajuda é um gesto de coragem. Entre em contato e agende sua consulta no consultório, no Setor Central de Goiânia.</p>
+    <a class="btn" href="https://wa.me/5562999231445?text=Ol%C3%A1%2C%20Yasmin!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container rodape">
+    <span>© <span id="ano"></span> Psicóloga Yasmin Marques Rocha · CRP 09/14744 · Todos os direitos reservados.</span>
+    <a href="https://www.instagram.com/psicologayasminmarques/" target="_blank" rel="noopener">@psicologayasminmarques</a>
+  </div>
+</footer>
+
+<a class="whats-flutuante" href="https://wa.me/5562999231445?text=Ol%C3%A1%2C%20Yasmin!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1112 21.8zm8.4-18.2A11.8 11.8 0 002 17.8L.3 24l6.3-1.7A11.8 11.8 0 0024 12c0-3.2-1.2-6.1-3.6-8.4z"/></svg>
+</a>
+
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  const menu = document.getElementById('menu');
+  document.getElementById('hamburguer').addEventListener('click', () => menu.classList.toggle('aberto'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('aberto')));
+  const obs = new IntersectionObserver(entradas => {
+    entradas.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: .12 });
+  document.querySelectorAll('.revelar').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
